@@ -13,3 +13,11 @@ Excel, Power BI and Tableau provide dashboard views; SQL queries support KPI ana
 ## Privacy
 
 Source data and data-bearing screenshots are excluded from this public portfolio. Project artifacts will be added only after a privacy review.
+
+## Repository contents
+
+The repository includes `Inventory.sql` and `Supply_Chain.sql` for KPI queries and `Supply-Chain-Analytics-Privacy-Edition.pptx` for the project overview. The presentation omits data-bearing screenshots.
+
+## Using the queries
+
+The scripts refer to the project schema and include fixed date filters. Adapt table and column names and date ranges to your own database before running them.
